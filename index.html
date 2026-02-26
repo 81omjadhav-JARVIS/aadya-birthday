@@ -1,0 +1,36 @@
+
+I hope this year gives you success, happiness, laughter, and everything 
+      you secretly wish for. Stay the amazing person you are. 
+      Never change your heart. 💖
+    </p>
+    <p>
+      Happy Birthday once again, Aadya. You truly deserve the best. 🎂✨
+    </p>
+  </div>
+</div>
+
+<script>
+let progress = 0;
+
+function next1(){
+  document.getElementById("screen1").classList.add("hidden");
+  document.getElementById("screen2").classList.remove("hidden");
+  document.getElementById("music").play();
+}
+
+function cutCake(){
+  if(progress < 100){
+    progress += 2;
+    document.getElementById("progress").style.width = progress + "%";
+  }
+  if(progress >= 100){
+    setTimeout(()=>{
+      document.getElementById("screen2").classList.add("hidden");
+      document.getElementById("screen3").classList.remove("hidden");
+    },500);
+  }
+}
+</script>
+
+</body>
+</html>
